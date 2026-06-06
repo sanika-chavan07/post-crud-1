@@ -1,0 +1,25 @@
+
+
+<div class="container mt-4">
+
+    <h1 class="text-center mb-4 dashboard-title">
+        Post Management Dashboard
+    </h1>
+
+    <div class="row">
+        <div class="col-lg-6 offset-lg-3">
+            <app-post-form
+                (emitUpdatedPost)="getUpdatedPost($event)"
+                [getEditPost]="editPostObj"
+                (emitNewPost)="getNewPost($event)">
+            </app-post-form>
+        </div>
+    </div>
+
+    <app-post-card
+        (emitEditPost)="getEditPost($event)"
+        (emitRemoveID)="getRemoveID($event)"
+        [getPostArr]="postArr">
+    </app-post-card>
+
+</div>
